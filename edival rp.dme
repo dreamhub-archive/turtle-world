@@ -1,0 +1,28 @@
+// DM Environment file for edival rp.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "ADMIN!YO.dm"
+#include "Boatsystem YO.dm"
+#include "build.dm"
+#include "edival rp.dm"
+#include "firespread.dm"
+#include "mining.dm"
+#include "notes.dm"
+#include "overlays.dm"
+#include "shoot.dm"
+#include "turf.dm"
+#include "weapons.dm"
+#include "map.dmp"
+// END_INCLUDE
+
